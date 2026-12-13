@@ -1,0 +1,7 @@
+google-genai>=1.20.0
+streamlit>=1.40.0
+SpeechRecognition>=3.10.4
+edge-tts>=6.1.12
+gTTS>=2.5.4
+pydantic>=2.7.0
+python-dotenv>=1.0.1
