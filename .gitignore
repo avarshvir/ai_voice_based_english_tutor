@@ -5,3 +5,4 @@ __pycache__/
 eval_results.json
 .DS_Store
 env.txt
+venv/
