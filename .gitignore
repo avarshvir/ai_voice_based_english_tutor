@@ -2,7 +2,6 @@
 .venv/
 __pycache__/
 *.pyc
-eval_results.json
 .DS_Store
 env.txt
 venv/
