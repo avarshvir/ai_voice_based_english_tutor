@@ -1,0 +1,129 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "passed": 6,
+  "total": 6,
+  "average_latency_ms": 4301,
+  "adaptation_log": [
+    "Turn 4: Adapted level Intermediate -> Beginner (score 3.3/10). Learner asked for simpler explanation, switched to basic prompt."
+  ],
+  "results": [
+    {
+      "id": "TC1_basic_grammar",
+      "description": "Basic grammar mistake (tense + irregular verb)",
+      "utterance": "Yesterday I go to market and buyed some vegetables for dinner.",
+      "passed": true,
+      "detected_language": "English",
+      "has_meaningful_mistake": true,
+      "correction": {
+        "original": "I go to market and buyed",
+        "natural_alternative": "I went to the market and bought",
+        "hindi_explanation": "Past tense mein 'go' ka 'went' aur 'buy' ka past form 'bought' hota hai."
+      },
+      "learner_confused": false,
+      "topic_changed_to": "",
+      "proficiency_after": 4.0,
+      "llm_latency_ms": 1419,
+      "tts_latency_ms": 5420,
+      "total_latency_ms": 6839,
+      "tutor_reply": "Yesterday past ki baat hai, isliye hum 'go' ki jagah 'went' aur 'buyed' ki jagah 'bought' use karte hain. Aap keh sakte hain: 'Yesterday I went to the market and bought some vegetables.' Can you tell me what kind of vegetables you bought?"
+    },
+    {
+      "id": "TC2_vocab_word_choice",
+      "description": "Vocabulary / word-choice mistake",
+      "utterance": "My manager did a very big angry on me during the office meeting.",
+      "passed": true,
+      "detected_language": "English",
+      "has_meaningful_mistake": true,
+      "correction": {
+        "original": "My manager did a very big angry on me",
+        "natural_alternative": "My manager got very angry with me",
+        "hindi_explanation": "Gussa hone ke liye 'did angry' nahi, 'got angry' ya 'was angry' ka use karte hain."
+      },
+      "learner_confused": false,
+      "topic_changed_to": "",
+      "proficiency_after": 4.0,
+      "llm_latency_ms": 1205,
+      "tts_latency_ms": 3419,
+      "total_latency_ms": 4625,
+      "tutor_reply": "Yahan 'did a very big angry' ki jagah hum 'got very angry' use karte hain. Aap keh sakte hain: My manager got very angry with me during the meeting. Why did he get upset with you?"
+    },
+    {
+      "id": "TC3_hinglish_mixed",
+      "description": "Hindi-to-English mixed sentence (Hinglish)",
+      "utterance": "Actually mujhe job interview ke liye thoda nervous feel ho raha hai, kaise start karu?",
+      "passed": true,
+      "detected_language": "Hinglish",
+      "has_meaningful_mistake": false,
+      "correction": null,
+      "learner_confused": false,
+      "topic_changed_to": "",
+      "proficiency_after": 4.0,
+      "llm_latency_ms": 1198,
+      "tts_latency_ms": 2182,
+      "total_latency_ms": 3381,
+      "tutor_reply": "Interview se pehle nervous feel karna normal hai. Aap apni introduction se start kar sakte hain jaise 'Tell me about yourself'. Can you try telling me a little bit about yourself in English?"
+    },
+    {
+      "id": "TC4_learner_confused",
+      "description": "Learner does not understand the tutor's explanation",
+      "utterance": "Samajh nahi aaya, please thoda aur simple Hindi mein samjhao.",
+      "passed": true,
+      "detected_language": "Hinglish",
+      "has_meaningful_mistake": false,
+      "correction": null,
+      "learner_confused": true,
+      "topic_changed_to": "",
+      "proficiency_after": 3.3,
+      "llm_latency_ms": 1162,
+      "tts_latency_ms": 2259,
+      "total_latency_ms": 3421,
+      "tutor_reply": "Koi baat nahi! Hum ekdum aasan tarike se shuru karte hain. Aapko bas apna naam aur apni hobby English mein batani hai. Kya aap bol sakte hain: My name is... and I like reading books?"
+    },
+    {
+      "id": "TC5_topic_change",
+      "description": "Learner changes the topic mid-conversation",
+      "utterance": "Chhodo job interview, let's practice ordering food at a restaurant instead.",
+      "passed": true,
+      "detected_language": "Hinglish",
+      "has_meaningful_mistake": false,
+      "correction": null,
+      "learner_confused": false,
+      "topic_changed_to": "Ordering food at a restaurant",
+      "proficiency_after": 3.3,
+      "llm_latency_ms": 904,
+      "tts_latency_ms": 2334,
+      "total_latency_ms": 3239,
+      "tutor_reply": "Bilkul, hum restaurant mein khana order karna seekhte hain! Aap kya khana pasand karenge? Can you tell me what you want to eat?"
+    },
+    {
+      "id": "TC6_async_interruption",
+      "description": "Learner interrupts while tutor is processing Turn A",
+      "passed": true,
+      "turn_a_dropped": true,
+      "turn_b_completed": true,
+      "final_turn_count": 1,
+      "latency_ms": 3922,
+      "tutor_reply": "Sure thing! Ordering coffee is a fun topic. What is your favorite coffee, and how do you usually order it?"
+    }
+  ],
+  "session_summary": {
+    "mistakes_overview": [
+      {
+        "original": "Yesterday I go to market and buyed some vegetables.",
+        "natural_alternative": "Yesterday I went to the market and bought some vegetables.",
+        "hindi_explanation": "Past tense mein baat karte waqt 'go' ka 'went' aur 'buy' ka past form 'bought' hota hai."
+      },
+      {
+        "original": "My manager did a very big angry on me.",
+        "natural_alternative": "My manager got very angry with me.",
+        "hindi_explanation": "Gussa hone ke liye 'did angry' nahi, balki 'got very angry' ka use karte hain."
+      }
+    ],
+    "practice_areas": [
+      "Practise simple past tense verbs like went, bought, and saw for things that happened yesterday.",
+      "Learn common emotion phrases such as 'got angry' or 'felt nervous' instead of literal translations.",
+      "Practise basic roleplay sentences for ordering food at a restaurant."
+    ],
+    "progress_assessment": "The learner is currently at a beginner level (around 3.3/10) and is comfortable mixing Hindi and English to communicate their needs. They successfully redirected the lesson when a topic felt too complex and showed good engagement when switching to the restaurant ordering topic. Focusing on basic past tense rules and natural phrasing will help build their confidence."
+  }
+}
